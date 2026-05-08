@@ -1,0 +1,8 @@
+﻿*.pth
+save/
+__pycache__/
+*.pyc
+Dataset/
+*.png
+*.jpg
+*.jpeg
